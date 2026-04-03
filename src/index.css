@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: #F7FAF7;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 스크롤 홀 이펙트 */
+.hole-section {
+  position: relative;
+}
+
+.hole-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: #F7FAF7;
+  pointer-events: none;
+  transition: none;
+}
